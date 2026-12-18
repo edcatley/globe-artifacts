@@ -2,51 +2,180 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Globe Artifacts — Manual</title>
-<style>
-  body {
-    margin: 0;
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-    background: #0f1115;
-    color: #f2f2f2;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    height: 100vh;
-    text-align: center;
-    padding: 20px;
-    box-sizing: border-box;
-  }
-  .card {
-    max-width: 480px;
-  }
-  h1 {
-    font-size: 1.8rem;
-    margin-bottom: 0.5rem;
-  }
-  p {
-    color: #b3b3b3;
-    line-height: 1.5;
-  }
-  .badge {
-    display: inline-block;
-    margin-top: 1.5rem;
-    padding: 6px 14px;
-    border-radius: 999px;
-    background: #1e2327;
-    color: #6ee7b7;
-    font-size: 0.85rem;
-    font-family: monospace;
-  }
-</style>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Globe manual</title>
+<meta name="description" content="How to set up, connect and use your Globe spherical display safely.">
+<link rel="icon" href="assets/globe-logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&family=Spectral:wght@400;600&display=swap">
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <div class="card">
-    <h1>🌍 Globe Artifacts</h1>
-    <p>This page is being served from the <code>/docs</code> folder via GitHub Pages.<br>
-    If you can read this, the setup worked.</p>
-    <div class="badge">docs/index.html → live</div>
+
+<header class="hero">
+  <div class="wrap">
+    <img class="wordmark" src="assets/globe-wordmark.svg" width="488" height="198" alt="Globe">
+    <h1>Set up, connect, play.</h1>
+    <p>Everything you need to run your Globe. Read the safety section before you plug it in.</p>
+    <nav aria-label="Sections">
+      <a href="#safety">Safety</a>
+      <a href="#unbox">Unbox</a>
+      <a href="#connect">Connect</a>
+      <a href="#play">Play</a>
+      <a href="#wifi">Your Wi-Fi</a>
+      <a href="#problems">Problems</a>
+      <a href="#updates">Updates</a>
+    </nav>
   </div>
+</header>
+
+<main class="wrap">
+
+<section id="safety">
+  <h2>Safety</h2>
+  <div class="note danger">
+    <strong>Inside is a 30 cm disk spinning at about 1,200 RPM. It can break fingers.</strong>
+    Never open the dome, and never lift, tilt or move Globe while the disk is turning.
+  </div>
+  <div class="note warning">
+    <strong>Globe flickers, and may trigger seizures in people with photosensitive epilepsy.</strong>
+    If anyone feels unwell, stop the display and move away. Anyone with a history of seizures should speak to a doctor before viewing.
+  </div>
+  <ul>
+    <li><strong>Check the voltage.</strong> Each unit is built for either 110 V or 220 V. The rating is printed above the mains inlet and must match your supply, or you risk a fire.</li>
+    <li><strong>Stop it if it wobbles or rattles.</strong> Unplug it once the disk has stopped, and <a href="#support">contact us</a> before running it again.</li>
+    <li><strong>Don’t touch Globe while it’s in use</strong>, and never leave children unattended with it.</li>
+    <li><strong>Keep it dry and indoors.</strong></li>
+    <li><strong>Don’t take it apart.</strong> The disk is carefully balanced, and nothing inside needs servicing by you.</li>
+  </ul>
+</section>
+
+<section id="unbox">
+  <h2>Unbox and place it</h2>
+  <div class="split">
+    <ol>
+      <li><strong>Lift it by the wooden base, never by the dome.</strong> It weighs about 10 kg, and the LEDs under the dome are easily damaged.</li>
+      <li><strong>Check it over.</strong> If the dome is cracked, the disk is bent or anything is loose, don’t plug it in. <a href="#support">Tell us</a> straight away.</li>
+      <li><strong>Put it on a firm, level surface</strong> that can hold at least 20 kg, where nobody will knock it. Leave clear space all round.</li>
+      <li><strong>Find your connection card.</strong> It has the name and passwords for your unit.</li>
+      <li><strong>Keep the packaging.</strong> It’s the only safe way to ship or store Globe.</li>
+    </ol>
+    <figure>
+      <img src="assets/globe.png" width="903" height="922" alt="Globe: a clear dome over an upright circular disk, on a square wooden base with a mains inlet in one side.">
+      <figcaption>Lift by the wooden base. The mains inlet is in the side.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="connect">
+  <h2>Power on and connect</h2>
+  <ol>
+    <li><strong>Plug in the mains cable.</strong> There’s no power switch, so Globe powers up straight away. The disk stays still until you start it, unless you’ve turned on <em>Auto-start on boot</em>.</li>
+    <li><strong>Join Globe’s Wi-Fi</strong> from your phone or computer. The network is named like <code>Globe-001-AP</code>, and the password is on your connection card.</li>
+    <li><strong>Open the portal in a browser.</strong> The address uses your device name from the card:
+      <code class="block">http://globe-server-<b>globe-001</b>.local/</code></li>
+  </ol>
+  <p class="tip">Globe’s own Wi-Fi has no internet, so this page may not load while you’re joined to it. Keep it open, or print it first.</p>
+</section>
+
+<section id="play">
+  <h2>Play something</h2>
+  <figure class="shot">
+    <img src="assets/portal-media.png" width="2200" height="1280" loading="lazy" alt="The portal's Media tab: Video, Picture, Planets and Weather buttons, with the playlist along the bottom and three round control icons at its right.">
+    <figcaption>The portal’s <em>Media</em> tab. Your playlist runs along the bottom.</figcaption>
+  </figure>
+  <ol>
+    <li><strong>Add media.</strong> Choose <em>Video</em>, <em>Picture</em>, <em>Planets</em> or <em>Weather</em>, fill in the details and confirm. It joins the playlist at the bottom. Weather needs <a href="#wifi">an internet connection</a>.</li>
+    <li><strong>Press <em>Start Globe</em></strong>, the first of the three icons at the right of the playlist. It spins the disk up, then plays your playlist on repeat.
+      <figure class="controls">
+        <img src="assets/portal-controls.png" width="316" height="132" alt="Three round icons: a globe, a ring and a play triangle.">
+        <figcaption><b>Globe</b>: start or stop everything. <b>Ring</b>: motor only. <b>Triangle</b>: playlist only.</figcaption>
+      </figure>
+    </li>
+    <li><strong>Wait for it to get up to speed.</strong> The display stays blank until then.</li>
+  </ol>
+  <p class="tip"><strong>It’s loud while it spins up.</strong> That’s normal, and it settles at full speed. A little jitter is normal too, and improves as it warms up.</p>
+  <p>Bold, high-contrast images look best.</p>
+
+  <h3>Stopping it</h3>
+  <ol>
+    <li><strong>Press the globe icon again</strong> (<em>Stop Globe</em>).</li>
+    <li><strong>Wait until the disk is completely still.</strong> It coasts for a while.</li>
+    <li><strong>Then unplug it.</strong> Cutting the power while it’s spinning can damage it.</li>
+  </ol>
+  <p class="tip"><strong>In an emergency, or if the portal stops responding, just unplug it.</strong> Keep clear until the disk is completely still.</p>
+</section>
+
+<section id="wifi">
+  <h2>Put it on your Wi-Fi</h2>
+  <p>This is optional, but weather and automatic software updates need it.</p>
+  <figure class="shot">
+    <img src="assets/portal-system.png" width="2200" height="1382" loading="lazy" alt="The portal's System tab: Firmware Updates with three upload buttons on the left; System Settings with Configure WiFi, an Auto-start on boot switch and three Display Gamma sliders on the right.">
+    <figcaption>The <em>System</em> tab: settings on the right, updates on the left.</figcaption>
+  </figure>
+  <ol>
+    <li>On the <em>System</em> tab, press <em>Configure WiFi</em>, choose your network and enter its password.</li>
+    <li>Connect your phone or computer to that same network.</li>
+    <li>Open the portal at the same address as before. Joining can take up to five minutes.</li>
+  </ol>
+  <p>If it can’t join, Globe goes back to its own Wi-Fi so you can try again.</p>
+  <p>The <em>System</em> tab also has <em>Auto-start on boot</em>, which spins up and plays as soon as Globe has power, so stand clear before you plug it in. The <em>Display Gamma</em> sliders adjust the colour.</p>
+</section>
+
+<section id="problems">
+  <h2>If something’s wrong</h2>
+  <p>Most problems clear with a restart: stop the disk, unplug, wait 30 seconds and plug back in.</p>
+  <dl>
+    <dt>It stopped by itself and the portal says “IMU: triggered”</dt>
+    <dd>Globe felt a knock and stopped for safety. Check it’s level and steady, then start it again.</dd>
+    <dt>It won’t spin</dt>
+    <dd>Restart it. If the portal says “Disconnected” at the top, give it a few minutes first.</dd>
+    <dt>The portal won’t open</dt>
+    <dd>Check you’re on the same Wi-Fi as Globe, and that the address starts with <code>http://</code>. Some office and public networks block <code>.local</code> addresses, so try a home network or Globe’s own Wi-Fi.</dd>
+    <dt>It didn’t join your Wi-Fi</dt>
+    <dd>Wait a few minutes for Globe’s own network to come back, rejoin it, and check the password you entered.</dd>
+    <dt>It wobbles, rattles or sounds different once up to speed</dt>
+    <dd>Stop it, unplug it and <a href="#support">contact us</a>. Don’t run it again.</dd>
+  </dl>
+</section>
+
+<section id="updates">
+  <h2>Updates</h2>
+  <div class="note warning">
+    <strong>Never cut the power during an update.</strong>
+    Wait for the success message. Interrupting it can permanently break your Globe.
+  </div>
+  <p>With internet access, the server software updates itself when Globe powers on, so the portal can take a few minutes to appear. Leave it plugged in until it does. The other two parts, and Globes without internet, are updated by hand:</p>
+  <ol>
+    <li>Download the file you need on a device with internet.</li>
+    <li>Stop the disk, then open the <em>System</em> tab and find <em>Firmware Updates</em> (<a href="#wifi">pictured above</a>).</li>
+    <li>Upload the file using the matching button, and wait for the success message.</li>
+  </ol>
+  <table>
+    <thead><tr><th>Part</th><th>Download</th><th>Afterwards</th></tr></thead>
+    <tbody>
+      <tr><td>Server</td><td><a href="https://github.com/edcatley/globe-artifacts/releases/tag/latest-software">the <code>.whl</code> file</a></td><td>Restart Globe to apply it</td></tr>
+      <tr><td>ESP32</td><td><a href="https://github.com/edcatley/globe-artifacts/releases/tag/latest-esp"><code>globe.bin</code></a></td><td>Nothing to do</td></tr>
+      <tr><td>FPGA</td><td><a href="https://github.com/edcatley/globe-artifacts/releases/tag/latest-fpga"><code>globetop.bin</code></a></td><td>Nothing to do</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<section id="care">
+  <h2>Care and moving</h2>
+  <p>Stop and unplug Globe first. Wipe the dome gently with a soft, lint-free cloth, using a little water if needed. Never use sprays or solvents, and don’t press on the dome.</p>
+  <p>To move it, carry it upright by the base. Ship or store it in its original packaging, somewhere dry.</p>
+</section>
+
+<section id="support">
+  <h2>Help</h2>
+  <p>Email <a href="mailto:support@catleytech.com">support@catleytech.com</a> with your device name and what happened.</p>
+  <p class="small">Globe is hand-built in a small batch, for indoor use at home. If yours arrives damaged or something isn’t right, email us and we’ll help.</p>
+</section>
+
+</main>
+
+<footer class="wrap">Globe by Catley Tech · <a href="https://catleytech.com">catleytech.com</a></footer>
 </body>
 </html>
